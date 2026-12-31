@@ -1,0 +1,6 @@
+*.rbxl
+*.rbxlx
+*.log
+.env
+.env.*
+.DS_Store

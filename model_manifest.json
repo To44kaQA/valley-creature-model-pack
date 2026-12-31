@@ -1,0 +1,54 @@
+[
+  {
+    "name": "Small-Guardian",
+    "original_name": "Малый страж",
+    "parts": 814,
+    "models": 9,
+    "snap_joints": 882,
+    "bytes": 3730847,
+    "sha256": "83e644c33774c4f7a68ee05c77faa74596c1e108e023e7c1f226c03c3cd42948",
+    "external_asset_links": 0,
+    "embedded_scripts": 0,
+    "external_object_references": 0,
+    "removed_stage_joints": 14
+  },
+  {
+    "name": "Shard-Golem",
+    "original_name": "Осколок",
+    "parts": 1640,
+    "models": 9,
+    "snap_joints": 2276,
+    "bytes": 8120185,
+    "sha256": "64604a56b0be2676267d3764b81754b8a97f8c20c0658cd2dc60ce487d6c86eb",
+    "external_asset_links": 0,
+    "embedded_scripts": 0,
+    "external_object_references": 0,
+    "removed_stage_joints": 16
+  },
+  {
+    "name": "Marionette",
+    "original_name": "Марионетка",
+    "parts": 932,
+    "models": 9,
+    "snap_joints": 1058,
+    "bytes": 4352426,
+    "sha256": "38477e18b0713dbff8f2d3b967eaa3e5bc748e728d48a96d645f8841ee07d50d",
+    "external_asset_links": 0,
+    "embedded_scripts": 0,
+    "external_object_references": 0,
+    "removed_stage_joints": 6
+  },
+  {
+    "name": "Marsh-Shadow",
+    "original_name": "Болотная тень",
+    "parts": 1598,
+    "models": 7,
+    "snap_joints": 1919,
+    "bytes": 7564113,
+    "sha256": "1ca151542c909164be01e39073bab01638b0822eae26f177f532b406b33352bf",
+    "external_asset_links": 0,
+    "embedded_scripts": 0,
+    "external_object_references": 0,
+    "removed_stage_joints": 9
+  }
+]

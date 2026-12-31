@@ -1,0 +1,15 @@
+{
+  "name": "ValleyCreatureModelPack",
+  "tree": {
+    "$className": "DataModel",
+    "ReplicatedStorage": {
+      "ValleyCreatureModels": {"$path": "models"},
+      "ValleyModelTools": {"$path": "src"}
+    },
+    "StarterPlayer": {
+      "StarterPlayerScripts": {
+        "ValleyGalleryDemo": {"$path": "examples/GalleryDemo.client.luau"}
+      }
+    }
+  }
+}
